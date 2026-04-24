@@ -14,7 +14,7 @@ PASSWORD_PATTERN = re.compile(r"^(?=.*[A-Za-z])(?=.*\d).{8,}$")
 USER_PASSWORD_COLUMN = "password_hash"
 HAS_LEGACY_HASHED_PASSWORD = False
 
-app = FastAPI(title="Simple Tasks API")
+app = FastAPI(title="Cписок дел")
 
 
 class UserCreate(BaseModel):
